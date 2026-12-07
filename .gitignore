@@ -1,0 +1,69 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/app/build/
+/app/coverage/
+/app/doc/api/
+**/Flutter/ephemeral/
+**/flutter_export_environment.sh
+**/Generated.xcconfig
+**/GeneratedPluginRegistrant.*
+
+# Android
+/app/android/.gradle/
+/app/android/captures/
+/app/android/local.properties
+/app/android/gradle-wrapper.jar
+/app/android/**/debug/
+/app/android/**/profile/
+/app/android/**/release/
+/app/android/.cxx/
+**/*.keystore
+**/*.jks
+
+# iOS and macOS
+**/Pods/
+**/Flutter/App.framework
+**/Flutter/Flutter.framework
+**/Flutter/Flutter.podspec
+**/DerivedData/
+**/xcuserdata/
+**/*.xcworkspace/xcuserdata/
+**/.symlinks/
+
+# Logs and temporary files
+*.log
+*.class
+*.pyc
+*.pyo
+*.swp
+*.tmp
+*.cache
+.build/
+.buildlog/
+.history/
+
+# Secrets and environment configuration
+.env
+.env.*
+*.pem
